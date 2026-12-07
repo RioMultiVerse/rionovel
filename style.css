@@ -1,1 +1,289 @@
 
+:root {
+  --bg: #06130f;
+  --surface: #10251d;
+  --green: #10b981;
+  --mint: #6ee7b7;
+  --white: #ecfdf5;
+  --muted: #9bb5aa;
+  --border: rgba(110,231,183,.15);
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--white);
+  font-family: Inter, "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--mint);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 7%;
+  border-bottom: 1px solid var(--border);
+  background: rgba(6,19,15,.88);
+  backdrop-filter: blur(20px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 24px;
+  font-weight: 750;
+  color: var(--white);
+}
+
+.logo, .app-icon {
+  display: inline-grid;
+  place-items: center;
+  background: linear-gradient(145deg,#34d399,#065f46);
+  color: white;
+  font-family: Georgia, serif;
+  box-shadow: 0 10px 35px #10b98130;
+}
+
+.logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+}
+
+nav {
+  display: flex;
+  gap: 26px;
+}
+
+nav a {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 24px 110px;
+  background:
+    radial-gradient(ellipse at 50% 20%,
+    #10b98120, transparent 60%);
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: var(--mint);
+}
+
+.app-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 28px;
+  font-size: 64px;
+  margin: 35px auto 0;
+  border: 1px solid #6ee7b780;
+}
+
+h1 {
+  font-size: clamp(52px,8vw,100px);
+  line-height: 1.02;
+  letter-spacing: -4px;
+  margin: 36px 0;
+}
+
+h1 span {
+  background: linear-gradient(90deg,#a7f3d0,#10b981);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  max-width: 610px;
+  margin: 0 auto;
+  font-size: 19px;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 38px 0;
+}
+
+.button {
+  padding: 14px 28px;
+  border-radius: 13px;
+  font-weight: 650;
+  transition: .25s;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.primary {
+  background: var(--green);
+  color: #03271b;
+  box-shadow: 0 12px 40px #10b98130;
+}
+
+.secondary {
+  border: 1px solid var(--border);
+  color: var(--white);
+  background: #ffffff05;
+}
+
+.platform {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.features {
+  max-width: 1200px;
+  margin: auto;
+  padding: 75px 30px;
+  text-align: center;
+}
+
+h2 {
+  font-size: clamp(32px,5vw,52px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin: 20px 0;
+}
+
+.section-intro {
+  color: var(--muted);
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+  margin-top: 48px;
+}
+
+.feature {
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  text-align: left;
+  background: linear-gradient(
+    145deg,#142c22,#0b1b15);
+  transition: .25s;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  border-color: var(--green);
+}
+
+.feature-icon {
+  font-size: 32px;
+  color: var(--mint);
+}
+
+.feature h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.feature p, .closing p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.closing {
+  text-align: center;
+  padding: 90px 24px;
+  background: radial-gradient(
+    ellipse,#10b98112,transparent 70%);
+}
+
+footer {
+  text-align: center;
+  border-top: 1px solid var(--border);
+  padding: 55px 20px;
+  color: var(--muted);
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 24px 0;
+  font-size: 14px;
+}
+
+.legal {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 45px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+}
+
+.legal h1 {
+  font-size: 48px;
+  letter-spacing: -2px;
+}
+
+.legal h2 {
+  font-size: 24px;
+  letter-spacing: 0;
+  margin-top: 35px;
+  color: var(--mint);
+}
+
+.legal p, .legal li {
+  color: #c0d7cb;
+}
+
+@media(max-width:800px) {
+  .feature-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:520px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 65px 20px;
+  }
+  .nav {
+    padding: 15px 20px;
+  }
+  .brand {
+    font-size: 20px;
+  }
+  nav {
+    gap: 14px;
+  }
+  .legal {
+    margin: 20px 12px;
+    padding: 24px;
+  }
+}
+
